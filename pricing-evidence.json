@@ -1,0 +1,1071 @@
+{
+  "checked_date": "2026-10-06",
+  "currency": "USD",
+  "scope": "Public pricing only. Projected endpoint records, no credentials or account data.",
+  "records": [
+    {
+      "model_id": "black-forest-labs/flux.2-pro",
+      "source_url": "https://openrouter.ai/api/v1/images/models/black-forest-labs/flux.2-pro/endpoints",
+      "endpoints": [
+        {
+          "provider": "Black Forest Labs",
+          "pricing": [
+            {
+              "billable": "output_image",
+              "unit": "megapixel",
+              "cost_usd": 0.03
+            }
+          ],
+          "supported_parameters": {
+            "aspect_ratio": {
+              "type": "enum",
+              "values": [
+                "1:1",
+                "4:3",
+                "3:4",
+                "3:2",
+                "2:3",
+                "16:9",
+                "9:16",
+                "21:9",
+                "auto"
+              ]
+            },
+            "output_format": {
+              "type": "enum",
+              "values": [
+                "png",
+                "jpeg"
+              ]
+            },
+            "n": {
+              "type": "range",
+              "min": 1,
+              "max": 1
+            },
+            "input_references": {
+              "type": "range",
+              "min": 0,
+              "max": 8
+            },
+            "seed": {
+              "type": "boolean"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "model_id": "bytedance-seed/seedream-4.5",
+      "source_url": "https://openrouter.ai/api/v1/images/models/bytedance-seed/seedream-4.5/endpoints",
+      "endpoints": [
+        {
+          "provider": "Seed",
+          "pricing": [
+            {
+              "billable": "output_image",
+              "unit": "image",
+              "cost_usd": 0.04
+            },
+            {
+              "billable": "input_image",
+              "unit": "image",
+              "cost_usd": 0
+            }
+          ],
+          "supported_parameters": {
+            "resolution": {
+              "type": "enum",
+              "values": [
+                "1K",
+                "2K",
+                "4K"
+              ]
+            },
+            "aspect_ratio": {
+              "type": "enum",
+              "values": [
+                "1:1",
+                "1:2",
+                "2:1",
+                "2:3",
+                "3:2",
+                "3:4",
+                "4:3",
+                "4:5",
+                "5:4",
+                "9:16",
+                "16:9",
+                "9:19.5",
+                "19.5:9",
+                "9:20",
+                "20:9",
+                "9:21",
+                "21:9",
+                "auto"
+              ]
+            },
+            "n": {
+              "type": "range",
+              "min": 1,
+              "max": 10
+            },
+            "input_references": {
+              "type": "range",
+              "min": 0,
+              "max": 14
+            },
+            "seed": {
+              "type": "boolean"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "model_id": "bytedance-seed/seedream-5-0-flash",
+      "source_url": "https://openrouter.ai/api/v1/images/models/bytedance-seed/seedream-5-0-flash/endpoints",
+      "endpoints": [
+        {
+          "provider": "Seed",
+          "pricing": [
+            {
+              "billable": "output_image",
+              "unit": "image",
+              "cost_usd": 0.018
+            },
+            {
+              "billable": "input_image",
+              "unit": "image",
+              "cost_usd": 0
+            }
+          ],
+          "supported_parameters": {
+            "resolution": {
+              "type": "enum",
+              "values": [
+                "1K",
+                "2K"
+              ]
+            },
+            "aspect_ratio": {
+              "type": "enum",
+              "values": [
+                "1:1",
+                "1:2",
+                "2:1",
+                "2:3",
+                "3:2",
+                "3:4",
+                "4:3",
+                "4:5",
+                "5:4",
+                "9:16",
+                "16:9",
+                "9:19.5",
+                "19.5:9",
+                "9:20",
+                "20:9",
+                "9:21",
+                "21:9",
+                "auto"
+              ]
+            },
+            "n": {
+              "type": "range",
+              "min": 1,
+              "max": 1
+            },
+            "input_references": {
+              "type": "range",
+              "min": 0,
+              "max": 14
+            },
+            "seed": {
+              "type": "boolean"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "model_id": "bytedance-seed/seedream-5-0-lite",
+      "source_url": "https://openrouter.ai/api/v1/images/models/bytedance-seed/seedream-5-0-lite/endpoints",
+      "endpoints": [
+        {
+          "provider": "Seed",
+          "pricing": [
+            {
+              "billable": "output_image",
+              "unit": "image",
+              "cost_usd": 0.035
+            },
+            {
+              "billable": "input_image",
+              "unit": "image",
+              "cost_usd": 0
+            }
+          ],
+          "supported_parameters": {
+            "resolution": {
+              "type": "enum",
+              "values": [
+                "2K",
+                "4K"
+              ]
+            },
+            "aspect_ratio": {
+              "type": "enum",
+              "values": [
+                "1:1",
+                "1:2",
+                "2:1",
+                "2:3",
+                "3:2",
+                "3:4",
+                "4:3",
+                "4:5",
+                "5:4",
+                "9:16",
+                "16:9",
+                "9:19.5",
+                "19.5:9",
+                "9:20",
+                "20:9",
+                "9:21",
+                "21:9",
+                "auto"
+              ]
+            },
+            "n": {
+              "type": "range",
+              "min": 1,
+              "max": 4
+            },
+            "input_references": {
+              "type": "range",
+              "min": 0,
+              "max": 14
+            },
+            "seed": {
+              "type": "boolean"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "model_id": "bytedance-seed/seedream-5-0-pro",
+      "source_url": "https://openrouter.ai/api/v1/images/models/bytedance-seed/seedream-5-0-pro/endpoints",
+      "endpoints": [
+        {
+          "provider": "Seed",
+          "pricing": [
+            {
+              "billable": "output_image",
+              "unit": "image",
+              "cost_usd": 0.045
+            },
+            {
+              "billable": "output_image",
+              "unit": "image",
+              "cost_usd": 0.09,
+              "variant": "high_resolution"
+            },
+            {
+              "billable": "input_image",
+              "unit": "image",
+              "cost_usd": 0.003
+            }
+          ],
+          "supported_parameters": {
+            "resolution": {
+              "type": "enum",
+              "values": [
+                "1K",
+                "2K"
+              ]
+            },
+            "aspect_ratio": {
+              "type": "enum",
+              "values": [
+                "1:1",
+                "1:2",
+                "2:1",
+                "2:3",
+                "3:2",
+                "3:4",
+                "4:3",
+                "4:5",
+                "5:4",
+                "9:16",
+                "16:9",
+                "9:19.5",
+                "19.5:9",
+                "9:20",
+                "20:9",
+                "9:21",
+                "21:9",
+                "auto"
+              ]
+            },
+            "n": {
+              "type": "range",
+              "min": 1,
+              "max": 1
+            },
+            "input_references": {
+              "type": "range",
+              "min": 0,
+              "max": 14
+            },
+            "seed": {
+              "type": "boolean"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "model_id": "google/gemini-3-pro-image",
+      "source_url": "https://openrouter.ai/api/v1/images/models/google/gemini-3-pro-image/endpoints",
+      "endpoints": [
+        {
+          "provider": "Google AI Studio",
+          "pricing": [
+            {
+              "billable": "input_image",
+              "unit": "token",
+              "cost_usd": 2e-06
+            },
+            {
+              "billable": "output_image",
+              "unit": "token",
+              "cost_usd": 0.00012
+            }
+          ],
+          "supported_parameters": {
+            "resolution": {
+              "type": "enum",
+              "values": [
+                "1K",
+                "2K",
+                "4K"
+              ]
+            },
+            "aspect_ratio": {
+              "type": "enum",
+              "values": [
+                "1:1",
+                "2:3",
+                "3:2",
+                "3:4",
+                "4:3",
+                "4:5",
+                "5:4",
+                "9:16",
+                "16:9",
+                "21:9"
+              ]
+            },
+            "n": {
+              "type": "range",
+              "min": 1,
+              "max": 1
+            },
+            "input_references": {
+              "type": "range",
+              "min": 0,
+              "max": 14
+            }
+          }
+        },
+        {
+          "provider": "Google Vertex",
+          "pricing": [
+            {
+              "billable": "input_image",
+              "unit": "token",
+              "cost_usd": 2e-06
+            },
+            {
+              "billable": "output_image",
+              "unit": "token",
+              "cost_usd": 0.00012
+            }
+          ],
+          "supported_parameters": {
+            "resolution": {
+              "type": "enum",
+              "values": [
+                "1K",
+                "2K"
+              ]
+            },
+            "aspect_ratio": {
+              "type": "enum",
+              "values": [
+                "1:1",
+                "2:3",
+                "3:2",
+                "3:4",
+                "4:3",
+                "4:5",
+                "5:4",
+                "9:16",
+                "16:9",
+                "21:9"
+              ]
+            },
+            "n": {
+              "type": "range",
+              "min": 1,
+              "max": 1
+            },
+            "input_references": {
+              "type": "range",
+              "min": 0,
+              "max": 14
+            }
+          }
+        }
+      ]
+    },
+    {
+      "model_id": "google/gemini-3.1-flash-image",
+      "source_url": "https://openrouter.ai/api/v1/images/models/google/gemini-3.1-flash-image/endpoints",
+      "endpoints": [
+        {
+          "provider": "Google AI Studio",
+          "pricing": [
+            {
+              "billable": "output_image",
+              "unit": "token",
+              "cost_usd": 6e-05
+            }
+          ],
+          "supported_parameters": {
+            "resolution": {
+              "type": "enum",
+              "values": [
+                "512",
+                "1K",
+                "2K",
+                "4K"
+              ]
+            },
+            "aspect_ratio": {
+              "type": "enum",
+              "values": [
+                "1:1",
+                "1:4",
+                "1:8",
+                "2:3",
+                "3:2",
+                "3:4",
+                "4:1",
+                "4:3",
+                "4:5",
+                "5:4",
+                "8:1",
+                "9:16",
+                "16:9",
+                "21:9"
+              ]
+            },
+            "n": {
+              "type": "range",
+              "min": 1,
+              "max": 1
+            },
+            "input_references": {
+              "type": "range",
+              "min": 0,
+              "max": 14
+            }
+          }
+        },
+        {
+          "provider": "Google Vertex",
+          "pricing": [
+            {
+              "billable": "output_image",
+              "unit": "token",
+              "cost_usd": 6e-05
+            }
+          ],
+          "supported_parameters": {
+            "resolution": {
+              "type": "enum",
+              "values": [
+                "512",
+                "1K",
+                "2K",
+                "4K"
+              ]
+            },
+            "aspect_ratio": {
+              "type": "enum",
+              "values": [
+                "1:1",
+                "1:4",
+                "1:8",
+                "2:3",
+                "3:2",
+                "3:4",
+                "4:1",
+                "4:3",
+                "4:5",
+                "5:4",
+                "8:1",
+                "9:16",
+                "16:9",
+                "21:9"
+              ]
+            },
+            "n": {
+              "type": "range",
+              "min": 1,
+              "max": 1
+            },
+            "input_references": {
+              "type": "range",
+              "min": 0,
+              "max": 14
+            }
+          }
+        }
+      ]
+    },
+    {
+      "model_id": "google/gemini-3.1-flash-lite-image",
+      "source_url": "https://openrouter.ai/api/v1/images/models/google/gemini-3.1-flash-lite-image/endpoints",
+      "endpoints": [
+        {
+          "provider": "Google Vertex",
+          "pricing": [
+            {
+              "billable": "output_image",
+              "unit": "token",
+              "cost_usd": 3e-05
+            }
+          ],
+          "supported_parameters": {
+            "resolution": {
+              "type": "enum",
+              "values": [
+                "1K"
+              ]
+            },
+            "aspect_ratio": {
+              "type": "enum",
+              "values": [
+                "1:1",
+                "1:4",
+                "1:8",
+                "2:3",
+                "3:2",
+                "3:4",
+                "4:1",
+                "4:3",
+                "4:5",
+                "5:4",
+                "8:1",
+                "9:16",
+                "16:9",
+                "21:9"
+              ]
+            },
+            "n": {
+              "type": "range",
+              "min": 1,
+              "max": 1
+            },
+            "input_references": {
+              "type": "range",
+              "min": 0,
+              "max": 14
+            }
+          }
+        },
+        {
+          "provider": "Google AI Studio",
+          "pricing": [
+            {
+              "billable": "output_image",
+              "unit": "token",
+              "cost_usd": 3e-05
+            }
+          ],
+          "supported_parameters": {
+            "resolution": {
+              "type": "enum",
+              "values": [
+                "1K"
+              ]
+            },
+            "aspect_ratio": {
+              "type": "enum",
+              "values": [
+                "1:1",
+                "1:4",
+                "1:8",
+                "2:3",
+                "3:2",
+                "3:4",
+                "4:1",
+                "4:3",
+                "4:5",
+                "5:4",
+                "8:1",
+                "9:16",
+                "16:9",
+                "21:9"
+              ]
+            },
+            "n": {
+              "type": "range",
+              "min": 1,
+              "max": 1
+            },
+            "input_references": {
+              "type": "range",
+              "min": 0,
+              "max": 14
+            }
+          }
+        }
+      ]
+    },
+    {
+      "model_id": "google/gemini-nano-banana-2.1",
+      "source_url": "https://openrouter.ai/api/v1/images/models/google/gemini-nano-banana-2.1/endpoints",
+      "endpoints": [
+        {
+          "provider": "Google AI Studio",
+          "pricing": [
+            {
+              "billable": "output_image",
+              "unit": "token",
+              "cost_usd": 3e-05
+            }
+          ],
+          "supported_parameters": {
+            "resolution": {
+              "type": "enum",
+              "values": [
+                "1K",
+                "2K",
+                "4K"
+              ]
+            },
+            "aspect_ratio": {
+              "type": "enum",
+              "values": [
+                "1:1",
+                "1:4",
+                "1:8",
+                "2:3",
+                "3:2",
+                "3:4",
+                "4:1",
+                "4:3",
+                "4:5",
+                "5:4",
+                "8:1",
+                "9:16",
+                "16:9",
+                "21:9"
+              ]
+            },
+            "n": {
+              "type": "range",
+              "min": 1,
+              "max": 1
+            },
+            "input_references": {
+              "type": "range",
+              "min": 0,
+              "max": 14
+            }
+          }
+        }
+      ]
+    },
+    {
+      "model_id": "openai/gpt-image-2",
+      "source_url": "https://openrouter.ai/api/v1/images/models/openai/gpt-image-2/endpoints",
+      "endpoints": [
+        {
+          "provider": "OpenAI",
+          "pricing": [
+            {
+              "billable": "input_image",
+              "unit": "token",
+              "cost_usd": 8e-06
+            },
+            {
+              "billable": "input_text",
+              "unit": "token",
+              "cost_usd": 5e-06
+            },
+            {
+              "billable": "output_image",
+              "unit": "token",
+              "cost_usd": 3e-05
+            }
+          ],
+          "supported_parameters": {
+            "aspect_ratio": {
+              "type": "enum",
+              "values": [
+                "1:1",
+                "3:2",
+                "2:3",
+                "4:3",
+                "3:4",
+                "16:9",
+                "9:16",
+                "21:9",
+                "auto"
+              ]
+            },
+            "quality": {
+              "type": "enum",
+              "values": [
+                "auto",
+                "low",
+                "medium",
+                "high"
+              ]
+            },
+            "background": {
+              "type": "enum",
+              "values": [
+                "auto",
+                "opaque"
+              ]
+            },
+            "n": {
+              "type": "range",
+              "min": 1,
+              "max": 10
+            },
+            "input_references": {
+              "type": "range",
+              "min": 0,
+              "max": 16
+            },
+            "output_compression": {
+              "type": "range",
+              "min": 0,
+              "max": 100
+            }
+          }
+        }
+      ]
+    },
+    {
+      "model_id": "openai/gpt-image-2.5-flare",
+      "source_url": "https://openrouter.ai/api/v1/images/models/openai/gpt-image-2.5-flare/endpoints",
+      "endpoints": [
+        {
+          "provider": "OpenAI",
+          "pricing": [
+            {
+              "billable": "input_image",
+              "unit": "token",
+              "cost_usd": 8e-06
+            },
+            {
+              "billable": "input_text",
+              "unit": "token",
+              "cost_usd": 5e-06
+            },
+            {
+              "billable": "output_image",
+              "unit": "token",
+              "cost_usd": 3e-05
+            }
+          ],
+          "supported_parameters": {
+            "aspect_ratio": {
+              "type": "enum",
+              "values": [
+                "1:1",
+                "3:2",
+                "2:3",
+                "4:3",
+                "3:4",
+                "16:9",
+                "9:16",
+                "21:9",
+                "auto"
+              ]
+            },
+            "quality": {
+              "type": "enum",
+              "values": [
+                "auto",
+                "low",
+                "medium",
+                "high",
+                "xhigh",
+                "max"
+              ]
+            },
+            "background": {
+              "type": "enum",
+              "values": [
+                "auto",
+                "transparent",
+                "opaque"
+              ]
+            },
+            "n": {
+              "type": "range",
+              "min": 1,
+              "max": 10
+            },
+            "input_references": {
+              "type": "range",
+              "min": 0,
+              "max": 16
+            },
+            "output_compression": {
+              "type": "range",
+              "min": 0,
+              "max": 100
+            }
+          }
+        }
+      ]
+    },
+    {
+      "model_id": "openai/gpt-image-2.5-sunburst",
+      "source_url": "https://openrouter.ai/api/v1/images/models/openai/gpt-image-2.5-sunburst/endpoints",
+      "endpoints": [
+        {
+          "provider": "OpenAI",
+          "pricing": [
+            {
+              "billable": "input_image",
+              "unit": "token",
+              "cost_usd": 8e-06
+            },
+            {
+              "billable": "input_text",
+              "unit": "token",
+              "cost_usd": 5e-06
+            },
+            {
+              "billable": "output_image",
+              "unit": "token",
+              "cost_usd": 3e-05
+            }
+          ],
+          "supported_parameters": {
+            "aspect_ratio": {
+              "type": "enum",
+              "values": [
+                "1:1",
+                "3:2",
+                "2:3",
+                "4:3",
+                "3:4",
+                "16:9",
+                "9:16",
+                "21:9",
+                "auto"
+              ]
+            },
+            "quality": {
+              "type": "enum",
+              "values": [
+                "auto",
+                "low",
+                "medium",
+                "high",
+                "xhigh",
+                "max"
+              ]
+            },
+            "background": {
+              "type": "enum",
+              "values": [
+                "auto",
+                "transparent",
+                "opaque"
+              ]
+            },
+            "n": {
+              "type": "range",
+              "min": 1,
+              "max": 10
+            },
+            "input_references": {
+              "type": "range",
+              "min": 0,
+              "max": 16
+            },
+            "output_compression": {
+              "type": "range",
+              "min": 0,
+              "max": 100
+            }
+          }
+        }
+      ]
+    },
+    {
+      "model_id": "recraft/recraft-v4.1",
+      "source_url": "https://openrouter.ai/api/v1/images/models/recraft/recraft-v4.1/endpoints",
+      "endpoints": [
+        {
+          "provider": "Recraft",
+          "pricing": [
+            {
+              "billable": "output_image",
+              "unit": "image",
+              "cost_usd": 0.035
+            }
+          ],
+          "supported_parameters": {
+            "aspect_ratio": {
+              "type": "enum",
+              "values": [
+                "1:1",
+                "4:3",
+                "3:4",
+                "16:9",
+                "9:16",
+                "auto"
+              ]
+            },
+            "n": {
+              "type": "range",
+              "min": 1,
+              "max": 6
+            },
+            "input_references": {
+              "type": "range",
+              "min": 0,
+              "max": 1
+            }
+          }
+        }
+      ]
+    },
+    {
+      "model_id": "x-ai/grok-imagine-image-2.0",
+      "source_url": "https://openrouter.ai/api/v1/images/models/x-ai/grok-imagine-image-2.0/endpoints",
+      "endpoints": [
+        {
+          "provider": "SpaceXAI",
+          "pricing": [
+            {
+              "billable": "input_image",
+              "unit": "image",
+              "cost_usd": 0.01
+            },
+            {
+              "billable": "output_image",
+              "unit": "image",
+              "cost_usd": 0.04,
+              "variant": "low_1k"
+            },
+            {
+              "billable": "output_image",
+              "unit": "image",
+              "cost_usd": 0.06,
+              "variant": "low_2k"
+            },
+            {
+              "billable": "output_image",
+              "unit": "image",
+              "cost_usd": 0.06,
+              "variant": "medium_1k"
+            },
+            {
+              "billable": "output_image",
+              "unit": "image",
+              "cost_usd": 0.08,
+              "variant": "medium_2k"
+            }
+          ],
+          "supported_parameters": {
+            "resolution": {
+              "type": "enum",
+              "values": [
+                "1K",
+                "2K"
+              ]
+            },
+            "aspect_ratio": {
+              "type": "enum",
+              "values": [
+                "1:1",
+                "3:4",
+                "4:3",
+                "9:16",
+                "16:9",
+                "2:3",
+                "3:2",
+                "9:19.5",
+                "19.5:9",
+                "9:20",
+                "20:9",
+                "1:2",
+                "2:1",
+                "auto"
+              ]
+            },
+            "quality": {
+              "type": "enum",
+              "values": [
+                "low",
+                "medium"
+              ]
+            },
+            "n": {
+              "type": "range",
+              "min": 1,
+              "max": 1
+            },
+            "input_references": {
+              "type": "range",
+              "min": 0,
+              "max": 3
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "google_output_token_estimates": {
+    "nano_banana_2": {
+      "1K": 1120,
+      "2K": 1680,
+      "4K": 2520
+    },
+    "nano_banana_pro": {
+      "1K": 1120,
+      "2K": 1120,
+      "4K": 2000
+    },
+    "nano_banana_2_1": {
+      "1K": 1120,
+      "2K": 1680,
+      "4K": 2520
+    }
+  },
+  "token_source": "https://ai.google.dev/gemini-api/docs/image-generation?hl=en",
+  "higgsfield_reference": {
+    "credit_usd": 0.05,
+    "nano_banana_pro_1k_2k_credits": 2,
+    "nano_banana_2_1k_2k_credits": 2,
+    "nano_banana_2_4k_credits": 4,
+    "credit_usd_status": "Published reference, not verified checkout top-up rate",
+    "source_url": "https://higgsfield.ai/blog/unlimited-nano-banana-2-plans"
+  }
+}
