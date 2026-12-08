@@ -6,7 +6,7 @@ For creative teams weighing whether to move repeatable image volume off Higgsfie
 
 ## Findings
 
-- Nano Banana Pro (1K/2K) cost ≈42% more on OpenRouter after the 5.5% credit-purchase fee than Higgsfield's 2-credit ($0.10) reference, before input charges; modeled savings come from routing routine work to cheaper Seedream models.
+- Nano Banana Pro (1K/2K) cost ≈42% more on OpenRouter after the 5.5% credit-purchase fee than Higgsfield's 2-credit ($0.10) reference (for metered attempts when the 5.5% fee is at least OpenRouter's $0.80 minimum, before input charges); modeled savings come from routing routine work to cheaper Seedream models.
 - At 5,000 attempts/month on the default balanced mix, the example estimates ≈$205/mo gross savings (≈41%) and ≈$80/mo net after $125/mo operating overhead, excluding build cost — assuming equal acceptance rates and no spare credits or unlimited coverage.
 
 ## Run locally
