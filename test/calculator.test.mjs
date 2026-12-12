@@ -46,3 +46,39 @@ test('same-model premium route is not incorrectly reported as a saving', () => {
   const r = calculate({ ...defaults, route: 'pro' });
   close(r.apiCash, 714.235); assert.ok(r.netSaving < 0);
 });
+test('exact break-even has no payback and adjacent volumes keep their signs', () => {
+  const at = assets => calculate({
+    ...defaults, assets, hfAttempts: 1, apiAttempts: 1, route: 'seedream',
+    allowance: 0.01, hosting: 4, maintenance: 0,
+  });
+  const below = at(95), even = at(96), above = at(97);
+  close(below.netSaving, -0.05);
+  assert.equal(below.payback, null);
+  assert.equal(even.netSaving, 0);
+  assert.equal(even.netPercent, 0);
+  assert.equal(even.payback, null);
+  assert.equal(even.firstYear, -defaults.build);
+  close(above.netSaving, 0.05);
+  close(above.payback, defaults.build / 0.05);
+});
+test('free attempts do not amplify fractional rounding at break-even', () => {
+  const r = calculate({
+    ...defaults, assets: 101, hfAttempts: 1.1, freeAttempts: 111, hfCredits: 500,
+    creditPrice: 0.117, apiAttempts: 1, route: 'seedream', allowance: 0.01,
+    hosting: 0, maintenance: 0,
+  });
+  assert.equal(r.creditDemand, 50);
+  assert.equal(r.netSaving, 0);
+  assert.equal(r.payback, null);
+});
+test('real sub-cent gains and losses survive the break-even check', () => {
+  const at = allowance => calculate({
+    ...defaults, assets: 1, hfAttempts: 1, apiAttempts: 1, hfCredits: 10,
+    creditPrice: 0.1, route: 'seedream', allowance, hosting: 0, maintenance: 0,
+  });
+  const gain = at(0.159), loss = at(0.161);
+  close(gain.netSaving, 0.001);
+  assert.ok(gain.payback > 0);
+  close(loss.netSaving, -0.001);
+  assert.equal(loss.payback, null);
+});

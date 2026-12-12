@@ -3,7 +3,8 @@ import { calculate, defaults, routes } from './calculator.mjs';
 const form = document.querySelector('#scenario');
 for (const input of form.querySelectorAll('input')) input.required = true;
 const money = (v, decimals = 2) => new Intl.NumberFormat('en-US', { style: 'currency', currency: 'USD', maximumFractionDigits: decimals }).format(v);
-const count = v => new Intl.NumberFormat('en-US', { maximumFractionDigits: 0 }).format(v);
+// Tenths of an attempt × eighths of a credit can yield 0.0125 credits.
+const count = new Intl.NumberFormat('en-US', { maximumFractionDigits: 4 }).format;
 const set = (id, value) => { document.getElementById(id).textContent = value; };
 let current = { ...defaults };
 
